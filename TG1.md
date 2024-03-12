@@ -26,14 +26,15 @@ A Plataforma de Gerenciamento de Senhas e Autenticação Multifator será um apl
 
 # Modelo de caso de uso
 ## 1. Identificar casos de uso de negócio por ator (cumprir metas do usuário)
-| Usuário|
-| -------------|
-| Gerenciar Senha|
-| Gerar Senha |
-| Acessar Senha|
-| Ativar 2FA|
-| Compartilhar Senhas|
-| Monitorar Dados|
+### Usuário:
+
+**»Gerenciar Senha;**  
+**»Gerar Senha;**  
+**»Acessar Senha;**  
+**»Ativar 2FA;**  
+**»Compartilhar Senhas;**  
+**»Monitorar Dados;**  
+
 
 ## 2. Descrever os casos de uso de forma resumida
 **Gerenciar Senha:** O Usuário pode cadastrar, editar e excluir senhas.
@@ -47,4 +48,30 @@ A Plataforma de Gerenciamento de Senhas e Autenticação Multifator será um apl
 **Compartilhar Senhas:** O Usuário pode escolher quais senhas deseja compartilhar, gerindo um token de acesso para aquele que deseja compartilhar.
 
 **Monitorar Dados:** O usario pode ativar a monitoração de seus dados, assim sendo notificado quando houver que tomar alguma ação necessaria em relação ao vazamento de seus dados.
+
+## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
+
+### Especificação de caso de uso
+| Identificador  | UC01|
+| ------------- | ------------- |
+| Nome| Gerenciar Senha|
+| Atores| Usuário|
+| Sumário| O usuário cadastra, organiza, edita exclui ou acessa suas senhas de forma segura|
+| Pré-condição  |  O usuário deve estar autenticado na plataforma|
+| Pós-condição  |   |
+| Pontos de Inclusão  |   |
+| Pontos de Extesão  |   |
+
+### Fluxo principal
+
+| Ações do ator  | Ações do sistema|
+| ------------- | ------------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+
+## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 
