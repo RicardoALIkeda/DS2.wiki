@@ -28,6 +28,7 @@ A Plataforma de Gerenciamento de Senhas e Autenticação Multifator será um apl
 ## 1. Identificar casos de uso de negócio por ator (cumprir metas do usuário)
 ### Usuário:
 
+**»Autenticar:**
 **»Gerenciar Senha;**  
 **»Gerar Senha;**  
 **»Acessar Senha;**  
@@ -37,7 +38,9 @@ A Plataforma de Gerenciamento de Senhas e Autenticação Multifator será um apl
 
 
 ## 2. Descrever os casos de uso de forma resumida
-**Gerenciar Senha:** O Usuário pode cadastrar, editar e excluir senhas.
+**Autenticar:** O Usuário pode se autenticar utilizando sua "senha mestre", digital, facial ou chave fisica.
+
+**Gerenciar Senha:** O Usuário pode cadastrar, editar ou excluir senhas.
 
 **Gerar Senha:** O Sistema gera senhas únicas para cada conta do usuario, podendo escolher que haja complexidade na senha.
 
@@ -54,11 +57,11 @@ A Plataforma de Gerenciamento de Senhas e Autenticação Multifator será um apl
 ### Especificação de caso de uso
 | Identificador  | UC01|
 | ------------- | ------------- |
-| Nome| Gerenciar Senha|
+| Nome| Acessar Senha|
 | Atores| Usuário|
-| Sumário| O usuário cadastra, organiza, edita exclui ou acessa suas senhas de forma segura|
-| Pré-condição  |  O usuário deve estar autenticado na plataforma|
-| Pós-condição  |   |
+| Sumário| O usuário busca pela senha desejada e a plataforma a apresenta de forma segura|
+| Pré-condição  |  O Usuário deve estar autenticado na plataforma|
+| Pós-condição  | O Usuário terá acessa à suas senhas|
 | Pontos de Inclusão  |   |
 | Pontos de Extesão  |   |
 
@@ -66,11 +69,10 @@ A Plataforma de Gerenciamento de Senhas e Autenticação Multifator será um apl
 
 | Ações do ator  | Ações do sistema|
 | ------------- | ------------- |
-| | |
-| | |
-| | |
-| | |
-| | |
+| 1. O usuário busca pela senha desejada| |
+| | 2. O sistema devolve os resultados similares a busca do usuário|
+| 3. O usuário escolhe uma das opções apresenta pelo sistema | |
+| | 4. O sistema devolve a senha a qual foi pedido|
 | | |
 
 ## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
