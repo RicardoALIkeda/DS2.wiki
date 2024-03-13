@@ -76,4 +76,5 @@ A Plataforma de Gerenciamento de Senhas e Autenticação Multifator será um apl
 | | |
 
 ## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
+[Blank diagram.pdf](https://github.com/RicardoALIkeda/DS2/files/14581040/Blank.diagram.pdf)
 
