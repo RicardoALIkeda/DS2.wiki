@@ -15,6 +15,7 @@
 ## 1. Introducao:
 O documento descreve os requisitos funcionais e não funcionais do Sistema de Gerenciamento de Senhas. A especificação serve como base para o desenvolvimento, teste e implementação do sistema.
 ## 2. Requisitos funcionais:
+
 ### Gerenciamento de Senhas:
 - Armazenamento seguro de senhas em formato criptografado.
 - Criação, edição e exclusão de senhas.
