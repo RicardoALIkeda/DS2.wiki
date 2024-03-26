@@ -35,6 +35,7 @@ O documento descreve os requisitos funcionais e não funcionais do Sistema de Ge
 ### Filtragem e busca: 
 - Mecanismo para filtrar e busca senhas por diversos critérios, como nome, login, email, categoria, data de criação, data da ultima modificacao ou data de último uso.
 - Integração com a pesquisa do sistema operacional ou do navegador para facilitar a localização de senhas.
+## Requisitos não funcionais:
 
 ## Regras de Negócio:
 
