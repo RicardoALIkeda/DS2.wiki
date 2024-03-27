@@ -55,7 +55,7 @@ Tutoriais para auxiliar os usuarios na utilizacao do sistema.
 Adaptacao de interface para diferentes tamanhos de telas e dispositivos.
 
 
-## Regras de Negócio:
+## Regras de Negócio
 - As senhas devem ter no minimo 8 caracteres e incluir letras maiusculas, minusculas, numeros e caracteres especiais
 - O histórico de senhas antigas deve ser armazenado para evitar a reutilização de senhas comprometidas.
 - O sistema deve bloquear o acesso após um número definido de tentativas de login inválidas.
