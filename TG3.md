@@ -36,7 +36,29 @@ O documento descreve os requisitos funcionais e não funcionais do Sistema de Ge
 - Mecanismo para filtrar e busca senhas por diversos critérios, como nome, login, email, categoria, data de criação, data da ultima modificacao ou data de último uso.
 - Integração com a pesquisa do sistema operacional ou do navegador para facilitar a localização de senhas.
 ## Requisitos não funcionais:
+### Seguranca: 
+Criptografia de senhas em repouso
+Implementacao de politicas de acesso e controle de permissoes
+Monitoramento de atividades suspeitas
+
+### Desempenho:
+Tempo de resposta rapido para operacoes de gerenciamento de senhas
+Capacidade de ligar com um grande numero de usuarios sem comprometer o desempenho
+Otimizacao de consultas de pesquisa para fornecer resultados rapidos e precisos
+
+### Usabilidade:
+Interface intuitiva e amigavel para facilitar o gerenciamento
+Suporte para diferente idiomas e personalizacao de interface
+Tutoriais para auxiliar os usuarios na utilizacao do sistema.
+
+### Acessibilidade:
+Adaptacao de interface para diferentes tamanhos de telas e dispositivos.
+
 
 ## Regras de Negócio:
+- As senhas devem ter no minimo 8 caracteres e incluir letras maiusculas, minusculas, numeros e caracteres especiais
+- O histórico de senhas antigas deve ser armazenado para evitar a reutilização de senhas comprometidas.
+- O sistema deve bloquear o acesso após um número definido de tentativas de login inválidas.
+- Os administradores do sistema devem ter acesso a logs para monitorar atividades e detectar anomalias
 
 
