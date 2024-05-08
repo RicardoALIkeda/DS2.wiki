@@ -5,16 +5,16 @@
 
 ## Descreva como os padrões foram aplicados e o motivo de sua utilização.
 
-### 1. Criador
-  O objeto Controller é o responsavel em criar
-### 2. Especialista na Informação
-  O padrão é aplicado ao componente GerenciadorSenha, que contem a logica de armazenamento e recuperação de senhas
-### 3. Acoplamento Baixo
-### 4. Controlador
-  O componente Controller, atua como ponto central da coordenação dos processos de Autenticação e GerenciadorSenha, assim chamando seus métodos e respondendo a eventos.
-### 5. Coesão Alta
+### Criador
+  A responsabilidade de criar objetos está atribuída à classe Controller, onde cria o método silicitarLogin(), que cria e retorna uma nova instância de Autenticação.
+### Especialista na Informação
+  O padrão é aplicado ao componente GerenciadorSenha, que é especialista em informações de login e senha dos usuários, contendo a lógica de armazenamento e recuperação de senhas, getSenha() e retornaSenha.
+### Acoplamento Baixo
+  É utilizado o padrão entre os objetos Controller e Autenticação, onde  depende apenas da classe Autenticação realizar a autenticação dos usuários, demonstrando que alteração de Autenticação não afetaria o funcionamento da Controller.
+### Controlador
+  O Componente Controller, atua como um controlador, recebendo as solicitações do Actor através da tela e delegando as tarefas para Autenticação e GerenciadorSenha.
+### coesão Alta
+  O padrão de coesão alta é utilizado em Autenticação, onde opera apenas a lógica de validação de credenciais.
 
-### 6. Polimorfismo
-### 7. Fabricação
-### 8. Indireção
-### 9. Variações Protegidas
+
+
