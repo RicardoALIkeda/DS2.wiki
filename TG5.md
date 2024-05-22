@@ -1,1 +1,1 @@
-• Elabore uma visão de alto nível do sistema do projeto, utilizando o diagrama de componentes. Descreva o motivo de um componente estar conectado a outro.
+![image](https://github.com/RicardoALIkeda/DS2/assets/89215809/3e69bba9-a8e6-483a-b6f0-af12570c6aac)
