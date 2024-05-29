@@ -1,5 +1,6 @@
 # Diagrama de pacote
-![image](https://github.com/RicardoALIkeda/DS2/assets/89215809/cf814032-756e-4a7e-8009-6c62b5725cde)
+![image](https://github.com/RicardoALIkeda/DS2/assets/89215809/9cd507c4-de99-4ab8-9aab-165d83277e49)
+
 ## Apresentação
 UIApresentações: Responsável por gerenciar a exibição das diferentes telas e elementos da interface do usuário.
 
