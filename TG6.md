@@ -4,6 +4,8 @@
 ## Apresentação
 UIApresentações: Responsável por gerenciar a exibição das diferentes telas e elementos da interface do usuário.
 
+UIGerenciadorSenha: Responsável por fornecer a interface gráfica para o usuário interagir com as funcionalidades de gerenciamento de senhas do sistema.
+
 ## Negócio
 MngAcessarSenha, MngGerarSenha, MngMonitorarDados, MngAtivar2FA: Classes que representam os diferentes casos de uso do sistema (acessar, gerar, monitorar e ativar 2FA).
 
