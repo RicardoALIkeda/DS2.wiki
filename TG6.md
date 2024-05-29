@@ -6,7 +6,7 @@ UIApresentações: Responsável por gerenciar a exibição das diferentes telas 
 ## Negócio
 MngAcessarSenha, MngGerarSenha, MngMonitorarDados, MngAtivar2FA: Classes que representam os diferentes casos de uso do sistema (acessar, gerar, monitorar e ativar 2FA).
 
-MngGerenciadorSenha: Classe principal da camada de negócio, responsável por coordenar as ações dos outros gerenciadores.
+MngGerenciadorSenha: Classe principal da camada de negócio, responsável por coordenar as ações.
 
 MngEntidadeSenha: Classe que representa a entidade "Senha" no sistema.
 
